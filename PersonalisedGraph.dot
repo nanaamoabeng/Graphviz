@@ -1,0 +1,15 @@
+digraph PersonlisedGraph {
+    rankdir=LR;
+    node [shape = circle];
+    init [shape = point, label = ""];
+    q0;
+    q1;
+    q2 [shape = doublecircle];
+
+    init -> q0;
+    q0 -> q0 [label = "b"];
+    q0 -> q1 [label = "c"];
+    q1 -> q2 [label = "b"];
+    q1 -> q0 [label = "c"];
+    q2 -> q1 [label = "c"];
+}
